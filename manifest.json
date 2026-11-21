@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "phil.hackernews",
+  "name": "Hacker News",
+  "version": "1.0.0",
+  "author": "phil",
+  "license": "MIT",
+  "description": "Top Hacker News stories of the day in the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Hacker News",
+    "description": "Top Hacker News stories of the day with popup reader.",
+    "category": "Info",
+    "aliases": [
+      "hn",
+      "hacker news",
+      "ycombinator"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "centerEnd",
+    "defaults": {
+      "autoRefresh": true,
+      "refreshMinutes": 15,
+      "storyCount": 10
+    },
+    "schema": [
+      {
+        "key": "autoRefresh",
+        "type": "boolean",
+        "label": "Periodically refresh stories in the background",
+        "defaultValue": true
+      },
+      {
+        "key": "refreshMinutes",
+        "type": "integer",
+        "label": "Background refresh interval (minutes)",
+        "min": 5,
+        "max": 120,
+        "step": 5,
+        "defaultValue": 15
+      },
+      {
+        "key": "storyCount",
+        "type": "integer",
+        "label": "Number of top stories to display",
+        "min": 3,
+        "max": 15,
+        "step": 1,
+        "defaultValue": 10
+      }
+    ]
+  }
+}

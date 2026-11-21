@@ -1,0 +1,49 @@
+{
+  "panel.title": "Hacker News",
+  "panel.topStories": "Top stories today",
+  "panel.loading": "Loading top stories…",
+  "panel.empty": "No stories available right now.",
+  "panel.error": "Could not load Hacker News stories.",
+  "panel.updatedAt": "Updated %1",
+  "panel.refresh": "Refresh stories (R)",
+  "panel.openFrontPage": "Open news.ycombinator.com",
+  "panel.enableAutoRefresh": "Enable background refresh (A)",
+  "panel.disableAutoRefresh": "Disable background refresh (A)",
+  "panel.autoRefreshOn": {
+    "one": "Auto-refresh every %1m · hn.algolia.com",
+    "other": "Auto-refresh every %1m · hn.algolia.com"
+  },
+  "panel.autoRefreshOff": "Background refresh off · manual only",
+  "panel.storyCount": {
+    "one": "%1 story",
+    "other": "%1 stories"
+  },
+  "bar.tooltipTitle": "Hacker News — Top story: %1",
+  "bar.tooltipIdle": "Hacker News — Top stories of the day",
+  "story.points": {
+    "one": "%1 pt",
+    "other": "%1 pts"
+  },
+  "story.comments": {
+    "one": "%1 comment",
+    "other": "%1 comments"
+  },
+  "story.openComments": {
+    "one": "Open %1 comment on Hacker News (C)",
+    "other": "Open %1 comments on Hacker News (C)"
+  },
+  "story.byAuthor": "by %1",
+  "time.justNow": "just now",
+  "time.minutesAgo": {
+    "one": "%1m ago",
+    "other": "%1m ago"
+  },
+  "time.hoursAgo": {
+    "one": "%1h ago",
+    "other": "%1h ago"
+  },
+  "time.daysAgo": {
+    "one": "%1d ago",
+    "other": "%1d ago"
+  }
+}
