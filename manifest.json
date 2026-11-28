@@ -22,7 +22,7 @@
       "ycombinator"
     ],
     "allowMultiple": false,
-    "defaultSection": "centerEnd",
+    "defaultSection": "center",
     "defaults": {
       "autoRefresh": true,
       "refreshMinutes": 15,
