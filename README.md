@@ -2,6 +2,14 @@
 
 An [Omarchy](https://omarchy.org/) shell bar widget plugin that shows the top Hacker News stories of the day in a keyboard-friendly popup reader.
 
+![Hacker News Reader popup panel](screenshots/popup-reader.png)
+
+*Keyboard-navigable popup reader anchored to the Omarchy bar.*
+
+![Hacker News bar icon and live tooltip](screenshots/bar-tooltip.png)
+
+*Bar icon with live hover tooltip showing the current #1 Hacker News story.*
+
 ## Features
 
 - **Bar icon & live tooltip** showing the current #1 Hacker News story.
