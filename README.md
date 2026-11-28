@@ -22,7 +22,7 @@ An [Omarchy](https://omarchy.org/) shell bar widget plugin that shows the top Ha
 ## Installation
 
 ```bash
-omarchy plugin add https://github.com/philippe-nougaillon/hacker-news-reader.git --enable
+omarchy plugin add https://github.com/philippe-nougaillon/hacker-news-reader-plugin.git --enable
 ```
 
 ### Updating
