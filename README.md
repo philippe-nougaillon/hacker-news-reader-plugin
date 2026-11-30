@@ -4,7 +4,7 @@ An [Omarchy](https://omarchy.org/) shell bar widget plugin that shows the top Ha
 
 ![Hacker News Reader popup panel](screenshots/popup-reader.png)
 
-*Keyboard-navigable popup reader anchored to the Omarchy bar.*
+*Keyboard-navigable popup reader anchored to the Omarchy bar (shown using the [Mondrian Theme](https://github.com/philippe-nougaillon/omarchy-mondrian-theme)).*
 
 ![Hacker News bar icon and live tooltip](screenshots/bar-tooltip.png)
 
